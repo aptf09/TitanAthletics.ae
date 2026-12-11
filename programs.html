@@ -129,7 +129,9 @@ p{ color:var(--chalk-dim); max-width:60ch; }
 .brand-text{ font-family:var(--display); font-size:1.05rem; letter-spacing:0.02em; }
 .brand-text span{ color:var(--cyan-bright); }
 
-.nav-links{ display:flex; gap:32px; align-items:center; }
+.nav-links{ display:flex; gap:22px; align-items:center; }
+.nav-links a, .nav-cta{ white-space:nowrap; }
+.nav-links a.nav-cta, .nav-links a.nav-cta:hover{ color:#060608; }
 .nav-links a{
   font-family:var(--cond); font-weight:600; letter-spacing:0.06em;
   text-transform:uppercase; font-size:0.88rem;
@@ -154,7 +156,8 @@ p{ color:var(--chalk-dim); max-width:60ch; }
 
 .nav-toggle{ display:none; background:none; border:0; color:var(--chalk); font-size:1.6rem; cursor:pointer; }
 
-@media (max-width: 860px){
+@media (max-width: 1040px){
+  .site-header{ background:#060608; backdrop-filter:none; -webkit-backdrop-filter:none; }
   .nav-links{
     position:fixed; top:71px; left:0; right:0; bottom:0;
     background-color:#060608; opacity:1; backdrop-filter:none; -webkit-backdrop-filter:none;
@@ -396,6 +399,7 @@ textarea{ resize:vertical; min-height:120px; }
 <li><a href="programs.html" class="active">Programs</a></li>
 <li><a href="coaches.html" class="">Coaches</a></li>
 <li><a href="gallery.html" class="">Achievements</a></li>
+<li><a href="testimonials.html" class="">Testimonials</a></li>
 <li><a href="schedule.html" class="">Schedule</a></li>
 <li><a href="contact.html" class="">Contact</a></li>
 
@@ -485,19 +489,19 @@ textarea{ resize:vertical; min-height:120px; }
           <li><a href="coaches.html">Coaches</a></li>
           <li><a href="schedule.html">Schedule</a></li>
           <li><a href="gallery.html">Achievements</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
         </ul>
       </div>
       <div>
         <h4>Get in touch</h4>
         <ul class="footer-links">
-          <li>Al Mizhar Track &amp; Field Centre, Dubai</li>
-          <li>hello@titanathletics.ae</li>
-          <li>+971 4 000 0000</li>
+          <li>Etisalat Academy, Dubai</li>
+          <li><a href="https://wa.me/971563392822">WhatsApp: +971 56 339 2822</a></li>
+          <li><a href="https://www.instagram.com/titanathletics/">Instagram: @titanathletics</a></li>
         </ul>
         <div class="social-row" style="margin-top:18px;">
-          <a href="#" aria-label="Instagram">IG</a>
-          <a href="#" aria-label="YouTube">YT</a>
-          <a href="#" aria-label="WhatsApp">WA</a>
+          <a href="https://www.instagram.com/titanathletics/" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+          <a href="https://wa.me/971563392822" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
         </div>
       </div>
     </div>
